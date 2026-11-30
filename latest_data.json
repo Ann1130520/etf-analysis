@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30 17:34:43",
+  "last_updated": "2026-11-30 19:58:09",
   "etfs": {
     "0050": {
       "symbol": "0050.TW",
@@ -269,39 +269,39 @@
   },
   "institutional": {
     "00981A": {
-      "date": "20261127",
-      "foreign_lots": 7007.0,
-      "trust_lots": 0.0,
-      "dealer_lots": 44194.8,
-      "total_lots": 51201.9
+      "date": "20261130",
+      "foreign_lots": 74161.1,
+      "trust_lots": 800.0,
+      "dealer_lots": 81296.2,
+      "total_lots": 156257.3
     },
     "0050": {
-      "date": "20261127",
-      "foreign_lots": 11484.0,
-      "trust_lots": 2150.0,
-      "dealer_lots": -2764.0,
-      "total_lots": 10870.0
-    },
-    "00940": {
-      "date": "20261127",
-      "foreign_lots": 3649.1,
-      "trust_lots": 0.0,
-      "dealer_lots": 63.0,
-      "total_lots": 3712.1
+      "date": "20261130",
+      "foreign_lots": 42643.2,
+      "trust_lots": 5617.0,
+      "dealer_lots": 12274.4,
+      "total_lots": 60534.6
     },
     "2330": {
-      "date": "20261127",
-      "foreign_lots": -8710.6,
-      "trust_lots": 912.1,
-      "dealer_lots": 592.4,
-      "total_lots": -7206.1
+      "date": "20261130",
+      "foreign_lots": 3663.8,
+      "trust_lots": 1241.7,
+      "dealer_lots": 145.3,
+      "total_lots": 5050.7
+    },
+    "00940": {
+      "date": "20261130",
+      "foreign_lots": 1838.0,
+      "trust_lots": 0.0,
+      "dealer_lots": 544.7,
+      "total_lots": 2382.7
     },
     "0056": {
-      "date": "20261127",
-      "foreign_lots": -403.3,
-      "trust_lots": 0.0,
-      "dealer_lots": -12340.5,
-      "total_lots": -12743.7
+      "date": "20261130",
+      "foreign_lots": -2012.0,
+      "trust_lots": 2426.0,
+      "dealer_lots": -9820.3,
+      "total_lots": -9406.3
     }
   },
   "history": {
@@ -1939,7 +1939,7 @@
       "id": "live-1",
       "title": "2026年12月ETF配息表：最後買進日、除息日與入帳日",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9JQ2hxWFNmRzFtQmVkM1RlRUgxMHI2OUVhOXI1MnQ3OEZhSzFLT3dSOXc3dWlTRVN2aVB4NDZ0bGdqX1ExUy1qbVZDb01lUVd5eXJ6ai1HcGlnMFdKakJIejlMSm53dw?oc=5",
-      "pubDate": "Mon, 30 Nov 2026 07:22:43 GMT",
+      "pubDate": "Mon, 30 Nov 2026 10:23:20 GMT",
       "source": "口袋證券",
       "sentiment": "bull",
       "sentimentLabel": "偏多焦點",
@@ -1959,17 +1959,6 @@
     },
     {
       "id": "live-3",
-      "title": "0056、00929皆輸0050「高股息≠抗跌」！00878除息1.25元反貼息、1張資產縮水1400元 | 存股族愛ETF | 股市",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBjNFFfbFMyeU1mZEJ5aGplQUNoLUhzZzVVM1ZJZHJ3Mm9CNVVQV1Q5WlY2T0RPcmJ3VGhSVGIwMzdRU3dmT05ESi1xOUpEdXFXRFg0?oc=5",
-      "pubDate": "Mon, 30 Nov 2026 02:40:24 GMT",
-      "source": "UDN",
-      "sentiment": "bear",
-      "sentimentLabel": "波動觀察",
-      "category": "dividend",
-      "impact": "即時追蹤四強 ETF（0050、0056、00981A、00940）成分股權重與資金籌碼脈動"
-    },
-    {
-      "id": "live-4",
       "title": "台股回神！百萬股東ETF誰最會漲？00981A近一周狂飆16.15%奪冠",
       "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1DMlVDQ2NiMERJcG5TMEZQSTVma1k0UWIwNGprWi1idlBjdFk2NDRMQm1VQnBNcHEtTzNQdEpESGJlc0pXdndkOEdoTnJfWDg?oc=5",
       "pubDate": "Mon, 30 Nov 2026 04:31:58 GMT",
@@ -1977,6 +1966,17 @@
       "sentiment": "bull",
       "sentimentLabel": "偏多焦點",
       "category": "active",
+      "impact": "即時追蹤四強 ETF（0050、0056、00981A、00940）成分股權重與資金籌碼脈動"
+    },
+    {
+      "id": "live-4",
+      "title": "0056、00929皆輸0050「高股息≠抗跌」！00878除息1.25元反貼息、1張資產縮水1400元 | 存股族愛ETF | 股市",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBjNFFfbFMyeU1mZEJ5aGplQUNoLUhzZzVVM1ZJZHJ3Mm9CNVVQV1Q5WlY2T0RPcmJ3VGhSVGIwMzdRU3dmT05ESi1xOUpEdXFXRFg0?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 02:40:24 GMT",
+      "source": "UDN",
+      "sentiment": "bear",
+      "sentimentLabel": "波動觀察",
+      "category": "dividend",
       "impact": "即時追蹤四強 ETF（0050、0056、00981A、00940）成分股權重與資金籌碼脈動"
     },
     {
@@ -2003,17 +2003,6 @@
     },
     {
       "id": "live-7",
-      "title": "00981A爆1.04億元違約交割，今年主動式ETF首例！違約交割越來越多，投資人如何預防？｜股市話題",
-      "link": "https://news.google.com/rss/articles/CBMioARBVV95cUxNekZDVWN1cjV4QTI4Q19FYWpRekVyUDJMTHl5YVNIUHZmY3QyN2oyRmRyRlFZbGNLb2dGbDRvT25NMnJNdnVVWVByRkltSHBielRtWTV0SDZ2Wm9nTS0wZktyUVpydVQydG45RGlxZjRFU0kyRTE5aU1LdVB5dG9obWZhT0xKV09TWUJxamRDbUtJb25ab3E2UVZzV3NIZGRWaUJsRWxXTU44ZUFTYlowaUdsOUxUeFcyVFU1Z0xiZ21FcTU5Z3VNTnpjeWZYS2hEcE9va2dISHRDV3ZwS0xtUWhsRzZiaFh3aE1LYWxSRmM1YTktU2ZmRl9ITkdzOV9WQ19vTExTeDVvWHFDMy04R2w5T0pxbS1kcW5Sem9PQy1yaGtZeHhyLVU2ZXFfeG1McVVkems2ZUN4WjVZTXR1cUpwY1M5blpjdTQ5bGVSMV83aGtwVWtSUWpYV1NTWl9SMzRSRUNvZ1JpQ2ZwZVlvd241S0lCb04xWGQ2aTFNOW05Y1J0eGdZMmFsNW9CTHphaFhPbFM0dWpWdGlwYzlyS1JGN1k3cW9ZYTlZMUhQbVBEOGUyT1c3WW9RVW1yVmJwRjdKenhIV3B4d3d2dk1tTGlXZXl4Tkg1VV8wUWxVd1dESnVFZldTYnVKUmhnZ0htcEsyZGtfbkhVZVRpUDlva1ZTQ21DRTl5eFZiNTFVSFRvcDVZbm1UbzRHNE83cThL?oc=5",
-      "pubDate": "Sun, 29 Nov 2026 10:22:16 GMT",
-      "source": "永豐金證券",
-      "sentiment": "neutral",
-      "sentimentLabel": "市場追蹤",
-      "category": "active",
-      "impact": "即時追蹤四強 ETF（0050、0056、00981A、00940）成分股權重與資金籌碼脈動"
-    },
-    {
-      "id": "live-8",
       "title": "00919 最新配息何時公布？第 15 次 12 月除息，上季 1.1 元創新高",
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9vUzRuNFVXUk91cGZoYmFQcWhaQ1RDSWZNc2dUOEYwVUFzOEpkR1lqMFlDaVhxQjl4NXlONHZwZjhDR2ljVGF4aE95SVRaLUhOYUtzXzJ5UUtVTTR4NUhqaw?oc=5",
       "pubDate": "Wed, 25 Nov 2026 08:00:00 GMT",
@@ -2024,7 +2013,7 @@
       "impact": "即時追蹤四強 ETF（0050、0056、00981A、00940）成分股權重與資金籌碼脈動"
     },
     {
-      "id": "live-9",
+      "id": "live-8",
       "title": "12/10 除息 00940(元大台灣價值高息) 配息快報｜每單位配發 0.06 元-ETF股長",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWldNaHJGaTkwOVRhNXp1R194aFdwNko3REhqTVZkY0lpa1hndWFVdDdXeERhN0xxN00yM09XTVloQlFYcGdEeHg3cF9QVmw0ZU51TzhQT0xPTXZwNXp4ajdtUXM5S1pNLXhEdk80RjVSZjd4YnctUjc1RWNjOU1xZg?oc=5",
       "pubDate": "Thu, 26 Nov 2026 10:00:50 GMT",
@@ -2032,6 +2021,17 @@
       "sentiment": "bull",
       "sentimentLabel": "偏多焦點",
       "category": "dividend",
+      "impact": "即時追蹤四強 ETF（0050、0056、00981A、00940）成分股權重與資金籌碼脈動"
+    },
+    {
+      "id": "live-9",
+      "title": "00981A爆1.04億元違約交割，今年主動式ETF首例！違約交割越來越多，投資人如何預防？｜股市話題",
+      "link": "https://news.google.com/rss/articles/CBMioARBVV95cUxNekZDVWN1cjV4QTI4Q19FYWpRekVyUDJMTHl5YVNIUHZmY3QyN2oyRmRyRlFZbGNLb2dGbDRvT25NMnJNdnVVWVByRkltSHBielRtWTV0SDZ2Wm9nTS0wZktyUVpydVQydG45RGlxZjRFU0kyRTE5aU1LdVB5dG9obWZhT0xKV09TWUJxamRDbUtJb25ab3E2UVZzV3NIZGRWaUJsRWxXTU44ZUFTYlowaUdsOUxUeFcyVFU1Z0xiZ21FcTU5Z3VNTnpjeWZYS2hEcE9va2dISHRDV3ZwS0xtUWhsRzZiaFh3aE1LYWxSRmM1YTktU2ZmRl9ITkdzOV9WQ19vTExTeDVvWHFDMy04R2w5T0pxbS1kcW5Sem9PQy1yaGtZeHhyLVU2ZXFfeG1McVVkems2ZUN4WjVZTXR1cUpwY1M5blpjdTQ5bGVSMV83aGtwVWtSUWpYV1NTWl9SMzRSRUNvZ1JpQ2ZwZVlvd241S0lCb04xWGQ2aTFNOW05Y1J0eGdZMmFsNW9CTHphaFhPbFM0dWpWdGlwYzlyS1JGN1k3cW9ZYTlZMUhQbVBEOGUyT1c3WW9RVW1yVmJwRjdKenhIV3B4d3d2dk1tTGlXZXl4Tkg1VV8wUWxVd1dESnVFZldTYnVKUmhnZ0htcEsyZGtfbkhVZVRpUDlva1ZTQ21DRTl5eFZiNTFVSFRvcDVZbm1UbzRHNE83cThL?oc=5",
+      "pubDate": "Fri, 27 Nov 2026 10:23:15 GMT",
+      "source": "永豐金證券",
+      "sentiment": "neutral",
+      "sentimentLabel": "市場追蹤",
+      "category": "active",
       "impact": "即時追蹤四強 ETF（0050、0056、00981A、00940）成分股權重與資金籌碼脈動"
     },
     {
