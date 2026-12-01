@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02 01:08:00",
+  "last_updated": "2026-12-02 03:39:58",
   "etfs": {
     "0050": {
       "symbol": "0050.TW",
@@ -211,22 +211,22 @@
     },
     "us": {
       "symbol": "^GSPC",
-      "price": 7394.74,
+      "price": 7405.01,
       "prev_close": 7344.73,
-      "change": 50.01,
-      "change_percent": 0.68,
-      "high": 7411.48,
+      "change": 60.28,
+      "change_percent": 0.82,
+      "high": 7412.35,
       "low": 7350.23,
-      "volume": 1181295000,
+      "volume": 1832955000,
       "status": "success"
     },
     "sox": {
       "symbol": "^SOX",
-      "price": 9780.06,
+      "price": 9912.72,
       "prev_close": 9438.71,
-      "change": 341.35,
-      "change_percent": 3.62,
-      "high": 9824.42,
+      "change": 474.01,
+      "change_percent": 5.02,
+      "high": 9912.72,
       "low": 9545.12,
       "volume": 0,
       "status": "success"
@@ -246,10 +246,10 @@
   "macro": {
     "usd_twd": {
       "symbol": "TWD=X",
-      "price": 32.91,
+      "price": 32.92,
       "prev_close": 32.99,
-      "change": -0.08,
-      "change_percent": -0.24,
+      "change": -0.07,
+      "change_percent": -0.21,
       "high": 32.98,
       "low": 32.81,
       "volume": 0,
@@ -257,10 +257,10 @@
     },
     "us_10y": {
       "symbol": "^TNX",
-      "price": 5.06,
+      "price": 5.05,
       "prev_close": 4.92,
-      "change": 0.14,
-      "change_percent": 2.85,
+      "change": 0.13,
+      "change_percent": 2.64,
       "high": 5.06,
       "low": 4.99,
       "volume": 0,
@@ -745,7 +745,7 @@
           7561.67,
           6910.39,
           7297.49,
-          7394.49
+          7405.19
         ],
         "sox": [
           7294.84,
@@ -800,7 +800,7 @@
           10146.32,
           8408.59,
           9186.71,
-          9781.48
+          9912.96
         ],
         "jp": [
           50836.55,
@@ -1715,7 +1715,7 @@
           7561.67,
           6910.39,
           7297.49,
-          7394.48
+          7405.28
         ],
         "sox": [
           5061.3,
@@ -1822,7 +1822,7 @@
           10146.32,
           8408.59,
           9186.71,
-          9780.88
+          9913.06
         ],
         "jp": [
           39470.44,
@@ -1948,12 +1948,12 @@
     },
     {
       "id": "live-2",
-      "title": "高股息逆襲0050！23檔ETF全數賺逾1成、「4匹黑馬」績效狂飆 00939大賺55.83％奪冠",
-      "link": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxOSmhobWdKaWZSQWxOYWQ2dWcza21hQVNmWlBDZEVpckRPNXJCeWtiOVd3ODF5RF9XTWt1b1hYa0l3a0dvUnRmRzBtMDdVSlhzZVphOWxybWRvdUxlMmJFMnVkSkRtM25sODlLNGQ1WFNfazZlZTR0a0h3UTdlcWk0U1djTEx2R2Y1cE5ZTktaZ2RfZ19SU1U2WTdwSUhDM2FUU1YwdnIzTXU5X0xocVBDWXRiUXFPZkRMeXlyQXFxeDNFN3dPamNXZEpsMVlka3V3QTFlMlpWNmJqNmFTMmR4TWdHQ002OGhjT2tQdEJBSGFna3hOSnJtazVqNVQ2UzFhS0hLZm1ocmZvMWJodFFGTVNIN2drWTB4X1d6VkdwbFRfTF9CWmVHYkFDaGxVRVFwWUl1dEJUU29YNFdzaTRFUmJpWTBSMG9GV21PTTNxRzZVdmRkclNHVEVNX3dSME5SNjk0d1ZoS0o?oc=5",
-      "pubDate": "Mon, 30 Nov 2026 23:20:00 GMT",
+      "title": "台股ETF受益人飆破2100萬人大關！0056、00919高息型人氣旺",
+      "link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxOMzFMOUNsTzd0Vm9STGNZX1lnZGIycTVVNTNvd01zUkpqTkctckU5YWJ3MlNDYW8yMFNxWTJkMWgyS05FM0FqQ0J0VkJOR0Z0THkza0FzQ3U5VEgyREN0S01YQWQtMUNUaGhKNnFLMmdhZkRuX0NkT3VKU1F6ajI1LURZNWxaVzZkbzFfcFBDSjNFSFRMbVVrdjFmV2oyRXBvdUU4bGZJRkNsYkp6Y1Z4Mm13RDJYWTlBTkctZXpUTnBhcGhuQk9NaW40WUR2VkpoSnY0V2J0N19oeFJyN2lLMXl2WEZXWG4xZ08tVjVzQk9MMUp4SHgyUGl2MjBzZGZNOWp6ZDdCbE0tcXhEQ1daWENVQllVbkpkVGxHZXM1UnIxUU9Zc1BRM2dLLTVvaUx6SFlCalF2VTNEbG1xVUNhZDRwNDA3QTY3X1B0V0JnMTI4V0p4?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 04:35:58 GMT",
       "source": "Yahoo股市",
-      "sentiment": "bull",
-      "sentimentLabel": "偏多焦點",
+      "sentiment": "neutral",
+      "sentimentLabel": "市場追蹤",
       "category": "macro",
       "impact": "即時追蹤四強 ETF（0050、0056、00981A、00940）成分股權重與資金籌碼脈動"
     },
@@ -1970,6 +1970,17 @@
     },
     {
       "id": "live-4",
+      "title": "00981A配息開獎！百萬股民等到0.47元「較上季縮水25％」 年化殖利率仍有8％...最後買進日、除息日一次看- 基金",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9BOUJDQk5QY0cwLUpYS1RJcUNvYjFod0FxQlJxVEhEUlpJUTZJR2pyY3BXcHdoRkw1bHRzbnpDTDZNVkthcU1DeUNpX2Y0TEh2YkhjWHgxNF9wUF9QYjhmRVlVLUpZckxQM2c?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 18:37:54 GMT",
+      "source": "旺得富理財網",
+      "sentiment": "bear",
+      "sentimentLabel": "波動觀察",
+      "category": "dividend",
+      "impact": "即時追蹤四強 ETF（0050、0056、00981A、00940）成分股權重與資金籌碼脈動"
+    },
+    {
+      "id": "live-5",
       "title": "00981A、00406A、00713配息整理包！2026年12月ETF除息行事曆、最後買進日一次看",
       "link": "https://news.google.com/rss/articles/CBMilANBVV95cUxNUmFKc0lYajJNMVZzQzFUeURIU0pXbHNCX1ZtLTQtZTNSUnkxWlFMWXMzZV9jeDhRaWxvbUViRldnd3lELVhEYXl1Mk1GNXV1OTZEQ2xPcFBKY0tZNVc2Xzd2MS1HbGhRTkVkQ204N2hQSko0Rmk5WWtXSnBNcTdFRGxoUHRSc01WUHB2dkJsTVFBMk5tS2lVUUN1eWM0VU0zVmYyeGZOX2ZlWENDUi1MV2psTU0ycXNubjNNQXAzSXNVbFFCZDVFYXc3d0VJLXM2NzZCMUl1OUxHX1gydmFpcjVSQnVua3otYmQ1TlYwSlNuNDdqS003RHBsOUpEcjRuZnp2TTJfZFo0RVZ1N0h0MmRTU3E0ZTZzSXBxQnlIMFlvWWRqQVJ1b0FValBQcUV1NzdLbWJXN3d2bDFyRm5WT0RVLVhyR21QYjZpeE5tcmNqcE1ubVZQejFyU3N4OGRDWENORkpJd242SDNNU2JpeWV6YTQtN2tqSWFsd1NybFF1R3oyNE5wNXpZSlpRU2p6aU1CTg?oc=5",
       "pubDate": "Tue, 01 Dec 2026 08:09:51 GMT",
@@ -1980,7 +1991,7 @@
       "impact": "即時追蹤四強 ETF（0050、0056、00981A、00940）成分股權重與資金籌碼脈動"
     },
     {
-      "id": "live-5",
+      "id": "live-6",
       "title": "快訊／103萬人注意！00981A配0.47元首縮水　12／16除息",
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5SU2YxRHkwdzkyaFYtR0lPYWM0WVhxbVFSNFBFMUk3WG5FTEtTZDg1S0dnZzhXT1ZZS01GeFZMWDJZREppNXY5U04wa2NWUTdTQWfSAVBBVV95cUxPOEFwRGpFS0JScnRMOG9MN0YxakNnakp1UzBkdkdXTkZ1bjJ1TFVtaFNWejNpUlFBRHhHVnRSZExVMFpTcDM0cklrUVdRYnlBdw?oc=5",
       "pubDate": "Tue, 01 Dec 2026 07:37:00 GMT",
@@ -1991,29 +2002,7 @@
       "impact": "即時追蹤四強 ETF（0050、0056、00981A、00940）成分股權重與資金籌碼脈動"
     },
     {
-      "id": "live-6",
-      "title": "12月ETF配息｜00919預估配1.25元創新高，配息率冠軍卻是它！39檔一次看",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBKeEpOYmVPa3RfcUNEUVc1ZmFvVUNYNU5DTldUSE5GY0l0UkZSdGZjZW1jZU5maXY3MkpVRHlPZFpLWHZPZmdsNHlvbTg4eExidUd0WEVQYWhzSmpPNEplVDNuckdwNzRpbVFYZEJhM3pQWHc?oc=5",
-      "pubDate": "Tue, 01 Dec 2026 02:15:00 GMT",
-      "source": "數位時代",
-      "sentiment": "bull",
-      "sentimentLabel": "偏多焦點",
-      "category": "dividend",
-      "impact": "即時追蹤四強 ETF（0050、0056、00981A、00940）成分股權重與資金籌碼脈動"
-    },
-    {
       "id": "live-7",
-      "title": "00981A配息開獎！百萬股民等到0.47元「較上季縮水25％」 年化殖利率仍有8％...最後買進日、除息日一次看- 基金",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9BOUJDQk5QY0cwLUpYS1RJcUNvYjFod0FxQlJxVEhEUlpJUTZJR2pyY3BXcHdoRkw1bHRzbnpDTDZNVkthcU1DeUNpX2Y0TEh2YkhjWHgxNF9wUF9QYjhmRVlVLUpZckxQM2c?oc=5",
-      "pubDate": "Tue, 01 Dec 2026 09:33:24 GMT",
-      "source": "旺得富理財網",
-      "sentiment": "bear",
-      "sentimentLabel": "波動觀察",
-      "category": "dividend",
-      "impact": "即時追蹤四強 ETF（0050、0056、00981A、00940）成分股權重與資金籌碼脈動"
-    },
-    {
-      "id": "live-8",
       "title": "0050搭配高股息ETF，一年領息竟然差兩萬多？！誰才是總資產冠軍？",
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBJcFh0UmZrdmFNTnlmRlgtdHlwYWxvZjRaUmFYeDg1WGMxbVEwa3dveGZ2WUs3UGRRU1IwRmc0YlYwYzZxRUJtdGJRQ3JEcWplX3RKMWJpaWRldTFoNGxnLQ?oc=5",
       "pubDate": "Tue, 01 Dec 2026 00:40:29 GMT",
@@ -2021,6 +2010,17 @@
       "sentiment": "neutral",
       "sentimentLabel": "市場追蹤",
       "category": "macro",
+      "impact": "即時追蹤四強 ETF（0050、0056、00981A、00940）成分股權重與資金籌碼脈動"
+    },
+    {
+      "id": "live-8",
+      "title": "12月ETF配息｜00919預估配1.25元創新高，配息率冠軍卻是它！39檔一次看",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBKeEpOYmVPa3RfcUNEUVc1ZmFvVUNYNU5DTldUSE5GY0l0UkZSdGZjZW1jZU5maXY3MkpVRHlPZFpLWHZPZmdsNHlvbTg4eExidUd0WEVQYWhzSmpPNEplVDNuckdwNzRpbVFYZEJhM3pQWHc?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 02:15:00 GMT",
+      "source": "數位時代",
+      "sentiment": "bull",
+      "sentimentLabel": "偏多焦點",
+      "category": "dividend",
       "impact": "即時追蹤四強 ETF（0050、0056、00981A、00940）成分股權重與資金籌碼脈動"
     },
     {
@@ -2036,28 +2036,17 @@
     },
     {
       "id": "live-10",
-      "title": "00981A配息從0.63元降到0.47元！除息日、發放日是何時，月領1萬要買幾張？ | 數位時代",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0wNVZzUlkxVWRWUXUtanRRSTFxb2Iwa1M1ejNMbVFpMEFaZUtQR1ZkM0hHZEhKTFFJV0d3Q3E3c09pSGZaYjFzV19vN1ZlMHlzRElvNTZ3?oc=5",
-      "pubDate": "Tue, 01 Dec 2026 09:55:54 GMT",
-      "source": "LINE TODAY",
-      "sentiment": "bear",
-      "sentimentLabel": "波動觀察",
+      "title": "百萬受益人看過來！00981A 配息估 0.47 元，最晚 12/15 買進",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0zdnZaQTJRQW90RlNfQXdObWplUWg1RGNGMFRLREZRVU41c1FTdVVuMGpqSzhCTVY1eUFCeFZHWmJ3V2gydVVqWUlCM2FJbWF0YWlTdGdURQ?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 12:41:00 GMT",
+      "source": "Business Insider Taiwan",
+      "sentiment": "bull",
+      "sentimentLabel": "偏多焦點",
       "category": "dividend",
       "impact": "即時追蹤四強 ETF（0050、0056、00981A、00940）成分股權重與資金籌碼脈動"
     },
     {
       "id": "live-11",
-      "title": "台股急跌時 0050和00919差在哪？股利價差雙賺 不敗教主教戰「造息永動機」",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5QOXZ1WDJFcHZOYUJSTWtUOEdhVTg4N3psNEhFVGo0MmFYZFMwRlo2dlRSaVZzZkdHVF83MGxzVEkxTEYyZlhpbmJjblRHZUhDdnR0ejZMdFZFWkhyY2FF?oc=5",
-      "pubDate": "Tue, 01 Dec 2026 07:43:00 GMT",
-      "source": "工商時報",
-      "sentiment": "bear",
-      "sentimentLabel": "波動觀察",
-      "category": "macro",
-      "impact": "即時追蹤四強 ETF（0050、0056、00981A、00940）成分股權重與資金籌碼脈動"
-    },
-    {
-      "id": "live-12",
       "title": "2026 年 12 月除息 ETF 一覽｜00919、00939、00406A 配息金額、除息日、最後買進日總整理",
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9WTG14UlRJWTR0TGxVUC11WTNxNUNTVTBfUkhSYmNtLTl6NEtmaXVsMGxCZUNseThobHR0N2g4VjVFM0FNV0l2RHVvSFlQX1IwYkNlNFEtWXQySTJkUG1IVg?oc=5",
       "pubDate": "Tue, 01 Dec 2026 00:30:00 GMT",
@@ -2065,6 +2054,17 @@
       "sentiment": "bull",
       "sentimentLabel": "偏多焦點",
       "category": "dividend",
+      "impact": "即時追蹤四強 ETF（0050、0056、00981A、00940）成分股權重與資金籌碼脈動"
+    },
+    {
+      "id": "live-12",
+      "title": "台股急跌時 0050和00919差在哪？股利價差雙賺 不敗教主教戰「造息永動機」",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5QOXZ1WDJFcHZOYUJSTWtUOEdhVTg4N3psNEhFVGo0MmFYZFMwRlo2dlRSaVZzZkdHVF83MGxzVEkxTEYyZlhpbmJjblRHZUhDdnR0ejZMdFZFWkhyY2FF?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 07:43:00 GMT",
+      "source": "工商時報",
+      "sentiment": "bear",
+      "sentimentLabel": "波動觀察",
+      "category": "macro",
       "impact": "即時追蹤四強 ETF（0050、0056、00981A、00940）成分股權重與資金籌碼脈動"
     }
   ]
