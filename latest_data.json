@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08 19:42:58",
+  "last_updated": "2026-12-08 21:30:01",
   "etfs": {
     "0050": {
       "symbol": "0050.TW",
@@ -1937,9 +1937,9 @@
   "live_news": [
     {
       "id": "live-1",
-      "title": "2026 年 12 月 ETF 配息表：最後買進日、除息日與入帳日",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9JQ2hxWFNmRzFtQmVkM1RlRUgxMHI2OUVhOXI1MnQ3OEZhSzFLT3dSOXc3dWlTRVN2aVB4NDZ0bGdqX1ExUy1qbVZDb01lUVd5eXJ6ai1HcGlnMFdKakJIejlMSm53dw?oc=5",
-      "pubDate": "Tue, 08 Dec 2026 07:04:49 GMT",
+      "title": "一張0050配息多少錢？報酬率比領股息更重要",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBiWUp2ODB6ZDFxX3NiODZGVzZvZkx1cU5LWE1wQUgyZnI0YldjSlVicTYybHlNTFJwNk8zazVpanotUW9VdHVwWDNMT3o0X2l3WUpXaWdR?oc=5",
+      "pubDate": "Thu, 03 Dec 2026 08:00:00 GMT",
       "source": "口袋證券",
       "sentiment": "bull",
       "sentimentLabel": "偏多焦點",
@@ -1992,23 +1992,23 @@
     },
     {
       "id": "live-6",
-      "title": "台股ETF單周3.5萬人下車！「這檔」逆勢狂吸3.3萬人 0056、00878也刷新紀錄",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ZUkZjMUJUZDl6eXAwOVBxMjFfTUM4NHk0VGQ3V2Z1YzBKSVRNc0FEUHY0TWtiN1BkSW5VU0VFUWs1b1Q5RXExd25EYw?oc=5",
-      "pubDate": "Tue, 08 Dec 2026 06:35:00 GMT",
-      "source": "FTNN 新聞網",
-      "sentiment": "neutral",
-      "sentimentLabel": "市場追蹤",
-      "category": "macro",
+      "title": "0056配息、成分股、除息日一次看！含除息交易攻略與0056、0050定期定額比較！？｜高股息ETF｜豐雲學堂2026 年 12 月",
+      "link": "https://news.google.com/rss/articles/CBMi6gNBVV95cUxOVS01T0E3OXYteC1lNzBZRll0aEpidVJLaUJ4c3R3NzhoZHZVak1RaWZxbzEydGdNaUtvQU5SYUZHZTYzWVhyZm5aNnpjc3ltMmxlR3pqY0J0b2ZZeWNKWTF1Qm1PTzRsZUVKNjJDQnNGR2JmVnFjQkJNX0dsOVlLbTBjLWZvZjV1X0pfWW1TRkJWSV9jUWhPbENGdjFSRU9vQi1kUXJTbDhSWTg4R0x4WnVLdmNOV3BZR010LWgzbXJ4U0gzeWY0NDJYeENIazNZd0N1b3dvUnRjYW8xY1F6Y1pXTFRsX2F6Rzg4VkpLeEFuRFlWUFRzMjFpSHg4Rm43eVF2TXlvdjRxQUd3dnl3M05mWmsyX0MwdldBVmdtcm5UZXNtUzRYTmhxYngzZ2xPWnVVaHBaZmg5dEI3aXRUS2o0UFVMdWRPU09KdnEweWNHYm5td2hoNWRHS2ptMWE1Y2E4NjhscFUzMkV1dzNVYVZ0YmFOcVBRRE52YUxNUzUxLXZzVGpmaWxuOG9JUEtKenJybGxIMHgxcDJFdmlTOVU0aXBnay16ZFA2Y0dEMWliaXFjd1VRcGhvcUxfaEdnQ0tkcWM3V1VIMUtaYy1ncjhaSTZwRXMzTy1RcVVXZGJrNUd2RmhCTFR3?oc=5",
+      "pubDate": "Mon, 19 Oct 2026 07:18:33 GMT",
+      "source": "永豐金證券",
+      "sentiment": "bull",
+      "sentimentLabel": "偏多焦點",
+      "category": "dividend",
       "impact": "即時追蹤四強 ETF（0050、0056、00981A、00940）成分股權重與資金籌碼脈動"
     },
     {
       "id": "live-7",
-      "title": "12月除息ETF配息會縮水嗎？從淨值組成與3大指標看懂續航力，附00918、00919、00929、00981A實測數據",
-      "link": "https://news.google.com/rss/articles/CBMi9wNBVV95cUxPdmwzLS05ejh6Vl9zczNPenU4S3RYRVlSVUk0enJrX0RJbnJ4T0pVX0NBY1QyUGpvNUx0eW5HNHFYZ1JDaHdKejZydzJ4b1RWbjQ4X3otc3FRZUJCbFVwZjFxNGJBR2VpOGZ1d2pRQkFHQVhtUERoNFFyb19CckNaTUV5elZTcGpGYy05dUtfSWVaVWQ4bjhoQ3lrNm1DMHltckoyTmhSTlp6ZmtYVTJEdUNhS0p1V1ZhS1djQ1hSSHFsSk1YN3hSd2x3cDNWQkVrSTJBRExadXRQZEpWSWVPX2dwNzFMUnB0MC1aY3ZSaFU0SHBJNXFSb2tmQ1RPVWE4b2VFTXFOLUpmOWZWQ1M4ZjRWQm1JSWljdUpWaUJrMGNYN05PMGtFVnpBbEJpZUxqWVJwaXVtNjJSc0VZZU94YThPOFhSRUJTU0djQUh1aFhHcHd6S3l6YXAyRlVwNTFSUjhFbXdYaHV0V3R4dlR2MFQ0azlHVXJRNmhQOGhDeFdzY0t5ZURrRWkzS1VlelB2bVlzMFFBaTJrMnVocG5zUzBvZUhrSjVkTEFIOW80b1g3Sk1zUEdmVktGN25KVU5ISUFEakRrOXNIZUpyb0pSaGtJSDVaOFFFQUFDX19adlJPZVNnQXg1Wk9kd3V0M1pkTndjUjd1WQ?oc=5",
-      "pubDate": "Thu, 26 Nov 2026 08:00:00 GMT",
-      "source": "永豐金證券",
-      "sentiment": "bear",
-      "sentimentLabel": "波動觀察",
+      "title": "00981A Q4配息出爐！外資看上瑤池金母 近20日狂掃63.75萬張",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5mMVhZOVR3WmFteHBDYjBwWlJ5Vm9BZEJZeUIzZlBaUHB5dDhhZ215YnJlYkpkLVpqNDc5czBQQ0NsRkF2ZGUzUm1lMA?oc=5",
+      "pubDate": "Tue, 08 Dec 2026 03:51:40 GMT",
+      "source": "三立新聞",
+      "sentiment": "bull",
+      "sentimentLabel": "偏多焦點",
       "category": "dividend",
       "impact": "即時追蹤四強 ETF（0050、0056、00981A、00940）成分股權重與資金籌碼脈動"
     },
@@ -2025,20 +2025,20 @@
     },
     {
       "id": "live-9",
-      "title": "00981A Q4配息出爐！外資看上瑤池金母 近20日狂掃63.75萬張",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5mMVhZOVR3WmFteHBDYjBwWlJ5Vm9BZEJZeUIzZlBaUHB5dDhhZ215YnJlYkpkLVpqNDc5czBQQ0NsRkF2ZGUzUm1lMA?oc=5",
-      "pubDate": "Tue, 08 Dec 2026 03:51:40 GMT",
-      "source": "三立新聞",
-      "sentiment": "bull",
-      "sentimentLabel": "偏多焦點",
-      "category": "dividend",
+      "title": "滿手台積電、0050心很慌？阮慕驊點名「這ETF」：比0056、00878更抗震 最後買進日曝",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9CVlFsM3R1aWFkckkwQ2o1cHNZLXhhLUFSN2pCU2h5Ym5HQVQ4WGVYQmlLc1pOdG8tdVdHbXFfQ1FFdHVKT0xOd1dWRQ?oc=5",
+      "pubDate": "Tue, 08 Dec 2026 13:15:00 GMT",
+      "source": "FTNN 新聞網",
+      "sentiment": "neutral",
+      "sentimentLabel": "市場追蹤",
+      "category": "macro",
       "impact": "即時追蹤四強 ETF（0050、0056、00981A、00940）成分股權重與資金籌碼脈動"
     },
     {
       "id": "live-10",
-      "title": "一張0050配息多少錢？報酬率比領股息更重要",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBiWUp2ODB6ZDFxX3NiODZGVzZvZkx1cU5LWE1wQUgyZnI0YldjSlVicTYybHlNTFJwNk8zazVpanotUW9VdHVwWDNMT3o0X2l3WUpXaWdR?oc=5",
-      "pubDate": "Thu, 03 Dec 2026 08:00:00 GMT",
+      "title": "2026 年 12 月 ETF 配息表：最後買進日、除息日與入帳日",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9JQ2hxWFNmRzFtQmVkM1RlRUgxMHI2OUVhOXI1MnQ3OEZhSzFLT3dSOXc3dWlTRVN2aVB4NDZ0bGdqX1ExUy1qbVZDb01lUVd5eXJ6ai1HcGlnMFdKakJIejlMSm53dw?oc=5",
+      "pubDate": "Tue, 08 Dec 2026 07:04:49 GMT",
       "source": "口袋證券",
       "sentiment": "bull",
       "sentimentLabel": "偏多焦點",
@@ -2047,6 +2047,17 @@
     },
     {
       "id": "live-11",
+      "title": "12月除息ETF配息會縮水嗎？從淨值組成與3大指標看懂續航力，附00918、00919、00929、00981A實測數據",
+      "link": "https://news.google.com/rss/articles/CBMi9wNBVV95cUxPdmwzLS05ejh6Vl9zczNPenU4S3RYRVlSVUk0enJrX0RJbnJ4T0pVX0NBY1QyUGpvNUx0eW5HNHFYZ1JDaHdKejZydzJ4b1RWbjQ4X3otc3FRZUJCbFVwZjFxNGJBR2VpOGZ1d2pRQkFHQVhtUERoNFFyb19CckNaTUV5elZTcGpGYy05dUtfSWVaVWQ4bjhoQ3lrNm1DMHltckoyTmhSTlp6ZmtYVTJEdUNhS0p1V1ZhS1djQ1hSSHFsSk1YN3hSd2x3cDNWQkVrSTJBRExadXRQZEpWSWVPX2dwNzFMUnB0MC1aY3ZSaFU0SHBJNXFSb2tmQ1RPVWE4b2VFTXFOLUpmOWZWQ1M4ZjRWQm1JSWljdUpWaUJrMGNYN05PMGtFVnpBbEJpZUxqWVJwaXVtNjJSc0VZZU94YThPOFhSRUJTU0djQUh1aFhHcHd6S3l6YXAyRlVwNTFSUjhFbXdYaHV0V3R4dlR2MFQ0azlHVXJRNmhQOGhDeFdzY0t5ZURrRWkzS1VlelB2bVlzMFFBaTJrMnVocG5zUzBvZUhrSjVkTEFIOW80b1g3Sk1zUEdmVktGN25KVU5ISUFEakRrOXNIZUpyb0pSaGtJSDVaOFFFQUFDX19adlJPZVNnQXg1Wk9kd3V0M1pkTndjUjd1WQ?oc=5",
+      "pubDate": "Thu, 26 Nov 2026 08:00:00 GMT",
+      "source": "永豐金證券",
+      "sentiment": "bear",
+      "sentimentLabel": "波動觀察",
+      "category": "dividend",
+      "impact": "即時追蹤四強 ETF（0050、0056、00981A、00940）成分股權重與資金籌碼脈動"
+    },
+    {
+      "id": "live-12",
       "title": "00918靠領息就能回本逾8成！達人揭5檔高股息ETF回本率排行：0056、00878都輸了- 基金",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB6WWc0SDZFVFdzbkVZeFVQWWNEbDZNUHhpOWxGZXFUNC1SMlVRNjljZmRjVWtnaFp4cE9wV3NWeVdmU0RHM0hJbC1pRUl5ZEEzQ01rbll6ZjV5bTc1MkNVMkE3R2IwYUcyU2c?oc=5",
       "pubDate": "Tue, 08 Dec 2026 08:38:23 GMT",
@@ -2054,17 +2065,6 @@
       "sentiment": "neutral",
       "sentimentLabel": "市場追蹤",
       "category": "macro",
-      "impact": "即時追蹤四強 ETF（0050、0056、00981A、00940）成分股權重與資金籌碼脈動"
-    },
-    {
-      "id": "live-12",
-      "title": "主動式ETF期貨00981A、00991A契約規格、保證金與槓桿試算，最低2.6萬就能買賣！｜豐雲學堂2026 年 12 月",
-      "link": "https://news.google.com/rss/articles/CBMiuANBVV95cUxPZWtXR2xNWFJVamVTYnZQTzZJclZJWWxoa0hkSVZqY1kwdmg0b0xUTjh3aEdSM0doUm5OUnMteVRRZ21FUlQxclFib3ZBOWh1dlBTdkdZOTdQdGkzX0lRSVo4eS0wR05EbURUSlh2WUN3ZElhZTZCaDFGcDExeVpzTTNkV1kzU25tSS1QMXhUR25OMWl4bE02U3JtcVNwUjNIaEJuTWxlb0xvWUtBWXRmM3ZZb0VUTzd4Z2dxYjFWSDNjSkhZaFNLRWZ5aEQ4ZFlneFJPMng4SG5vX0pFdWR0RnRUa2pmTWFhSDR5MVpodlZyZ0xtRXRnaUZzdkl0eWF2WHllbmNhcGhtUExhRXduWnU5aFVjZFpPcXdSbnF3UjRWZnY0dzEzVnBVM0gzZVFiWUV6WXVHMVQ3bElpOWRnLTdoOVhHUXQ4ejZrTDVqeDYzOTdoQldHcnNzTE5mRTlha3NwMmhHLUU2NkRrWkNTODk3RTg5MWl1MW0zS1ZXeEtmdVdXUllLZkVjc3BlbV80dm5YbHp5aHE1MzBJYUJQeDVLTm1BYmtyNExIcE9XZ2hUR1NsWGcweg?oc=5",
-      "pubDate": "Tue, 08 Dec 2026 01:58:41 GMT",
-      "source": "永豐金證券",
-      "sentiment": "neutral",
-      "sentimentLabel": "市場追蹤",
-      "category": "active",
       "impact": "即時追蹤四強 ETF（0050、0056、00981A、00940）成分股權重與資金籌碼脈動"
     }
   ]
