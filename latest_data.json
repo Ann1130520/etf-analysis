@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12 02:27:53",
+  "last_updated": "2026-12-12 06:58:06",
   "etfs": {
     "0050": {
       "symbol": "0050.TW",
@@ -178,21 +178,21 @@
     "2330": {
       "symbol": "2330.TW",
       "price": 2010.0,
-      "prev_close": 2120.0,
-      "change": -110.0,
-      "change_percent": -5.19,
+      "prev_close": 2110.0,
+      "change": -100.0,
+      "change_percent": -4.74,
       "high": 2035.0,
       "low": 2000.0,
       "volume": 37535888,
       "status": "success",
       "technicals": {
-        "ma5": 2152.0,
-        "ma20": 2184.5,
-        "ma60": 2340.25,
-        "ma240": 2159.52,
-        "bias_20": -7.99,
-        "bias_60": -14.11,
-        "rsi14": 40.4,
+        "ma5": 2102.0,
+        "ma20": 2167.5,
+        "ma60": 2334.08,
+        "ma240": 2161.85,
+        "bias_20": -7.27,
+        "bias_60": -13.88,
+        "rsi14": 34.6,
         "trend": "均線下方弱勢整理"
       }
     }
@@ -211,21 +211,21 @@
     },
     "us": {
       "symbol": "^GSPC",
-      "price": 7107.06,
+      "price": 7066.17,
       "prev_close": 7046.57,
-      "change": 60.49,
-      "change_percent": 0.86,
+      "change": 19.6,
+      "change_percent": 0.28,
       "high": 7124.74,
       "low": 7029.13,
-      "volume": 1490687000,
+      "volume": 3638493000,
       "status": "success"
     },
     "sox": {
       "symbol": "^SOX",
-      "price": 9199.44,
+      "price": 9167.84,
       "prev_close": 8794.95,
-      "change": 404.49,
-      "change_percent": 4.6,
+      "change": 372.89,
+      "change_percent": 4.24,
       "high": 9218.1,
       "low": 8822.37,
       "volume": 0,
@@ -246,10 +246,10 @@
   "macro": {
     "usd_twd": {
       "symbol": "TWD=X",
-      "price": 33.05,
+      "price": 33.04,
       "prev_close": 33.0,
-      "change": 0.05,
-      "change_percent": 0.15,
+      "change": 0.04,
+      "change_percent": 0.12,
       "high": 33.12,
       "low": 32.99,
       "volume": 0,
@@ -745,7 +745,7 @@
           6910.39,
           7297.49,
           7297.07,
-          7107.01
+          7066.17
         ],
         "sox": [
           7033.57,
@@ -800,7 +800,7 @@
           8408.59,
           9186.71,
           9362.48,
-          9199.2
+          9167.84
         ],
         "jp": [
           49507.21,
@@ -1715,7 +1715,7 @@
           6910.39,
           7297.49,
           7297.07,
-          7107.11
+          7066.17
         ],
         "sox": [
           5149.78,
@@ -1822,7 +1822,7 @@
           8408.59,
           9186.71,
           9362.48,
-          9199.26
+          9167.84
         ],
         "jp": [
           38701.9,
@@ -1959,21 +1959,21 @@
     },
     {
       "id": "live-3",
-      "title": "6檔主動式ETF降息還有人慘掛蛋！「這檔」今爆量73萬張崩7% 連4配0.138元恐怕不保",
-      "link": "https://news.google.com/rss/articles/CBMitANBVV95cUxQTXpscW1USDBVM3ZZTWVuWVVEWE1raTQ2cVBoWXp3b05XQjlmTVhBVGpvX3hYWVF0c3FudndnTy1JRUs3TVRldFctNzVxUXZpUEI4MllnMk5sQzNyOGZMbUM1UXlPMEpjX2dRcmo4SnotZ3V2RWo2Z0JkczJUSkQ3eEZBQjhac0x4WXRUbkNOZnFWemFSc2pFSFVNQ2JrU0RqaFlQS2x3ZXRDdlR0b2ZpYnBaNkJCY295UkwwRkdFc2Z4V29tRlVfbXdUU18zdHhKdHNZOWJkbVIzbEV0UU9oa2F5b1pnZ1FHVUszbHFCMlRKTUhwMC10TXBoa1hsclcxTWVWRWxFM0wzOC01QWNqclNabnk1bkM2dmNGb2Q1ZVNKbnpka1FsVVkwTEI1UmdsTUR5aGUxb2FzM0kzTnJYQXNGU2hIYUV4b1JXc2dxOUpqRHhMcFJhX1IzS2VBRHFDVE9xa1FuOGN0VXBfcHg5cFpoRTRoWjlMcGxmbXFlc3N6MFNPYTdoVjhjdnkzaklkaEd4Y0tqRi1hN0x4eWFWcDNicElFZzVqQ0ItTFBKX0ZWdmRq?oc=5",
-      "pubDate": "Fri, 11 Dec 2026 02:40:50 GMT",
+      "title": "00940開盤秒填息、全年配息創歷史新高！今年已3度調升配息金額下半年績效狠甩多數主動式ETF",
+      "link": "https://news.google.com/rss/articles/CBMimwRBVV95cUxQNnBOMzhJaGdyNnVTcm00b3lJTkZWRk0xSU14cnNqNDBUV1NqMUNqU0J3RUxudmVRYUtvcU9JYkg0b3hNaThvcVdKejdHdG5YOU9CZ0xxcTJHN3ljVVdld1p0b3BGLWF6NEJkdTRpVWtzcjZURDdVUGxnNWhpZWI3cm01MGNMM1R1SUs2RkFQSXpmeXhHdFZLSzhGV3RlV2s2X091Z0o2dWEtV2hfTi15cFVQWEtrQ3BKU2pBRUxfQlM4RVEtNUtlQU9IcklEbm1BVWRnbXRRYjBjQTFkZGpMODlwREJndU9MWmFvempRUXNHY015Y010elhGaXJmWk13Z09ONzQybXltNTMtVm42N0F0SVRWMXViSEdzTkJkb19LaElyc0hDNV81RnNVLUZOVFdKbXlza0otQnh4T2xUSWJTdEZlUHNSamU4MVQ5VFlFV1ZSNC16SGU3UWRqTTRwcEN3MUstNTY4T0NIdE9HTkhscmF4emRTUjI2YXNObUcySERkdkhQMUdLdkRVdnR4alBtNXpOdVF6X2dTb0p2a3VKdnFuTDRqY25MdXI3ZFoxUFJtM2kzU0NpcWRRWlUzM29QUDIzdnZ4bUk1UFBONWhxbF82Mm1wZjNwZzhFd0kwMjRmOTQxVFlFd0V1RkFpSGZXcENHa0ljQjk1MW5yOGlQQlQ0Sk1Cdl9RVHFsVm1SOGxwQzBnLWRvZw?oc=5",
+      "pubDate": "Thu, 10 Dec 2026 08:05:00 GMT",
       "source": "Yahoo股市",
-      "sentiment": "bear",
-      "sentimentLabel": "波動觀察",
-      "category": "active",
+      "sentiment": "bull",
+      "sentimentLabel": "偏多焦點",
+      "category": "dividend",
       "impact": "即時追蹤四強 ETF（0050、0056、00981A、00940）成分股權重與資金籌碼脈動"
     },
     {
       "id": "live-4",
-      "title": "2026高股息ETF績效與配息雙榜揭曉！5檔跑贏大盤，這檔ETF全年殖利率衝破17%",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBrbW51VExwS3NIWjVZaTB3bTdfV1JreXZSMHlPWjd4QjdrMVMtWWgyZ3pVdWFkODlWMzlYckVWRzBJQXZFQmxYN1ZmZ0VzS00?oc=5",
-      "pubDate": "Fri, 11 Dec 2026 08:37:36 GMT",
-      "source": "鉅亨網",
+      "title": "年初砸100萬買ETF誰賺最多？0050、0056、00878、00919績效大體檢配息王竟非報酬王- 理財",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBYTk5IR0hCV1k4LXhzWTVTTFlUeVljbkJzNEw2Y2Qxb1o3UUNRMW9WZ1RDUnQ2S204ZFoxcmNmMThaWVNLVDhCd2dpM3B5TVVyXzJyemdUMDdZZThBNVFJ?oc=5",
+      "pubDate": "Thu, 10 Dec 2026 07:53:00 GMT",
+      "source": "工商時報",
       "sentiment": "bull",
       "sentimentLabel": "偏多焦點",
       "category": "dividend",
@@ -1981,10 +1981,10 @@
     },
     {
       "id": "live-5",
-      "title": "年初砸100萬買ETF誰賺最多？0050、0056、00878、00919績效大體檢配息王竟非報酬王- 理財",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBYTk5IR0hCV1k4LXhzWTVTTFlUeVljbkJzNEw2Y2Qxb1o3UUNRMW9WZ1RDUnQ2S204ZFoxcmNmMThaWVNLVDhCd2dpM3B5TVVyXzJyemdUMDdZZThBNVFJ?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 07:53:00 GMT",
-      "source": "工商時報",
+      "title": "2026高股息ETF績效與配息雙榜揭曉！5檔跑贏大盤，這檔ETF全年殖利率衝破17%",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBrbW51VExwS3NIWjVZaTB3bTdfV1JreXZSMHlPWjd4QjdrMVMtWWgyZ3pVdWFkODlWMzlYckVWRzBJQXZFQmxYN1ZmZ0VzS00?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 08:37:36 GMT",
+      "source": "鉅亨網",
       "sentiment": "bull",
       "sentimentLabel": "偏多焦點",
       "category": "dividend",
@@ -2014,10 +2014,10 @@
     },
     {
       "id": "live-8",
-      "title": "00881值得投資嗎？成分股、最新配息、績效表現與定期定額試算（附與0052、0050完整比較）｜豐雲學堂2026 年 12 月",
-      "link": "https://news.google.com/rss/articles/CBMi8gNBVV95cUxPZUlSMVdtbHI2WnRDejZYRTFTaDRHaFpRM3ItWURlN2dRa3VWTWZLSGd2bFBJMXF2ZXhXZW1UdWNudHVMOFhlOV9EVk9Tc2IzdjRfQ3FZWkxjR2ZSeUlEelVNTnlxeDJWX1FtNGNyREZRcnNsZ0pmMEpwVnpOblJaeEpHZ1V2RUkzR3YzZzE4c0dKLTNzN3lZczQ2dXlRUnp3VGc3cjNHVURBOVBlN3hMNUlaME51Umx2bEFhbS1wMU5jMEU2cHMwQW5YUTA2a3d3bTVMQk5rLUR2QzZSY1J2MGtTQkQzQU0zY3RrNjJ6b1d3SG1wUjhEZjRYV0tOQkFYMEpmbldxZk5sdnZZZmNrelhRaGhreEZhazZrRzl5TjE5VERqWGlUdk5kUE9vWXI3WmRWaGtfak1IR3NXRnNMdnQ0dmZ3QzJrdFpPLWswOHUzSW1NYVBfeUZmeVZVb0YtNGEzUHNqSkRGLTVQUzdFY3dpSDFsbWx5LW1OLXhJNzZvQ3VKRXh0Z2c1VTFoZUNleG1lYy1SZW1haDlGUXdybGJyYko1QnNabU1tcmkxOUVhbF9tMWFzdU9teE1Vc0hwYTNqUHV0Y28xQU9KRHVwbmFFZVRVTjRYR0ZSczhMSEhORUJGU0d3SllUbTMxVVNFNEE?oc=5",
-      "pubDate": "Fri, 11 Dec 2026 04:13:20 GMT",
-      "source": "永豐金證券",
+      "title": "不買0056+00878+00919！達人年領200萬股息點出「高息三霸最大盲點」：年近50我存00406A加「2檔月配息ETF」打造退休現金流",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcjdQQ0tFbnM0NERPc0I3TXNoMVVwYUVtTHgxNmJUazdJak5JNUVMMnp6T1JOZ1lKMjN4dHVnbE90T19WeTgyMlNHX2N2NU9TeDN0akVtX28yT2F1UzM0akp0WklBSDMtR3FqdnFFVHkyYkk2bUFNR1FPVkJ4M0RLcA?oc=5",
+      "pubDate": "Thu, 10 Dec 2026 08:00:00 GMT",
+      "source": "今周刊",
       "sentiment": "bull",
       "sentimentLabel": "偏多焦點",
       "category": "dividend",
@@ -2025,17 +2025,6 @@
     },
     {
       "id": "live-9",
-      "title": "2026年誰打敗0050？台股ETF績效前10強出爐，連高息與ESG市值型也入榜",
-      "link": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxOcUQzc0pGQVo5UTJsbUZTQ2c1MzNhcEVuc3FBdlVral90MjM4eWdZV0dUREJqNlR3RkJIUkNIbG5NRWFNWEQxVUlWcDNvVGMyeGNvWjdRMWFVMGVteVdKQ0RZdHZ0NVFsSm95dHJ1Z243eXR1ZE8wZ2ltZ21Hb3dUc04wR0NDd3g1WVdPaFBFUlM1Z1B0T0JLT2RoQUxSTGlaaGNBRHMwdy05bnVIM2ZWZTk0dGV0cWhZYTdHYzV0bHoxVjdDZExwaXdTTVVzS2NWaVRlcTRUQnhkUjlqYWlSX3pqNnppclpxWlBmQmxKYmdUOXFqN1lFR0RHcHlXdGt4eTFKYlZtbTJlMXdSakZ3UE53RWJaM2hoZjctWDJvd0VDYzN4cGlXU2trb2tlcWJzSXBuY0VjOWwwQkJVenk3WVAyVWFYdFFyLUplaFlLNDhsTEQzbXl2VjVsSjdxZ1pSazZkY3RES2l3RmxvdFJoNHJ2bFFCVm5NWXZn?oc=5",
-      "pubDate": "Fri, 11 Dec 2026 09:02:31 GMT",
-      "source": "Yahoo股市",
-      "sentiment": "bull",
-      "sentimentLabel": "偏多焦點",
-      "category": "macro",
-      "impact": "即時追蹤四強 ETF（0050、0056、00981A、00940）成分股權重與資金籌碼脈動"
-    },
-    {
-      "id": "live-10",
       "title": "0056、00878、00919高股息ETF比較：配息頻率、除息日、成分股與選股邏輯",
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5sYVRlQUJEODE3V3BGN2ZteFUwVkNmam1fTVBrOERvY0ZTSEV1ckpZSXYyUk9WNnVDaHdOQjNMUnJpLS13YkdieFlOX0tkZEVZUUJibmF3?oc=5",
       "pubDate": "Mon, 07 Dec 2026 08:00:00 GMT",
@@ -2046,22 +2035,33 @@
       "impact": "即時追蹤四強 ETF（0050、0056、00981A、00940）成分股權重與資金籌碼脈動"
     },
     {
-      "id": "live-11",
-      "title": "2026年誰打敗0050？台股ETF績效前10強出爐，連高息與ESG市值型也入榜",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBYaW1HT0p2WmtQZFlCRlBaNlJZTGFzbmpCd2UxTDRQMDlVanYyZ2dnaThEaXpSanVmQ1AxdVc0Q3k5dW1RWlg4STRYVTgxbkU?oc=5",
-      "pubDate": "Fri, 11 Dec 2026 09:02:31 GMT",
-      "source": "鉅亨網",
+      "id": "live-10",
+      "title": "00881值得投資嗎？成分股、最新配息、績效表現與定期定額試算（附與0052、0050完整比較）｜豐雲學堂2026 年 12 月",
+      "link": "https://news.google.com/rss/articles/CBMi8gNBVV95cUxPZUlSMVdtbHI2WnRDejZYRTFTaDRHaFpRM3ItWURlN2dRa3VWTWZLSGd2bFBJMXF2ZXhXZW1UdWNudHVMOFhlOV9EVk9Tc2IzdjRfQ3FZWkxjR2ZSeUlEelVNTnlxeDJWX1FtNGNyREZRcnNsZ0pmMEpwVnpOblJaeEpHZ1V2RUkzR3YzZzE4c0dKLTNzN3lZczQ2dXlRUnp3VGc3cjNHVURBOVBlN3hMNUlaME51Umx2bEFhbS1wMU5jMEU2cHMwQW5YUTA2a3d3bTVMQk5rLUR2QzZSY1J2MGtTQkQzQU0zY3RrNjJ6b1d3SG1wUjhEZjRYV0tOQkFYMEpmbldxZk5sdnZZZmNrelhRaGhreEZhazZrRzl5TjE5VERqWGlUdk5kUE9vWXI3WmRWaGtfak1IR3NXRnNMdnQ0dmZ3QzJrdFpPLWswOHUzSW1NYVBfeUZmeVZVb0YtNGEzUHNqSkRGLTVQUzdFY3dpSDFsbWx5LW1OLXhJNzZvQ3VKRXh0Z2c1VTFoZUNleG1lYy1SZW1haDlGUXdybGJyYko1QnNabU1tcmkxOUVhbF9tMWFzdU9teE1Vc0hwYTNqUHV0Y28xQU9KRHVwbmFFZVRVTjRYR0ZSczhMSEhORUJGU0d3SllUbTMxVVNFNEE?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 04:13:20 GMT",
+      "source": "永豐金證券",
       "sentiment": "bull",
       "sentimentLabel": "偏多焦點",
-      "category": "macro",
+      "category": "dividend",
+      "impact": "即時追蹤四強 ETF（0050、0056、00981A、00940）成分股權重與資金籌碼脈動"
+    },
+    {
+      "id": "live-11",
+      "title": "6檔主動式ETF降息還有人慘掛蛋！「這檔」今爆量73萬張崩7% 連4配0.138元恐怕不保",
+      "link": "https://news.google.com/rss/articles/CBMitANBVV95cUxQTXpscW1USDBVM3ZZTWVuWVVEWE1raTQ2cVBoWXp3b05XQjlmTVhBVGpvX3hYWVF0c3FudndnTy1JRUs3TVRldFctNzVxUXZpUEI4MllnMk5sQzNyOGZMbUM1UXlPMEpjX2dRcmo4SnotZ3V2RWo2Z0JkczJUSkQ3eEZBQjhac0x4WXRUbkNOZnFWemFSc2pFSFVNQ2JrU0RqaFlQS2x3ZXRDdlR0b2ZpYnBaNkJCY295UkwwRkdFc2Z4V29tRlVfbXdUU18zdHhKdHNZOWJkbVIzbEV0UU9oa2F5b1pnZ1FHVUszbHFCMlRKTUhwMC10TXBoa1hsclcxTWVWRWxFM0wzOC01QWNqclNabnk1bkM2dmNGb2Q1ZVNKbnpka1FsVVkwTEI1UmdsTUR5aGUxb2FzM0kzTnJYQXNGU2hIYUV4b1JXc2dxOUpqRHhMcFJhX1IzS2VBRHFDVE9xa1FuOGN0VXBfcHg5cFpoRTRoWjlMcGxmbXFlc3N6MFNPYTdoVjhjdnkzaklkaEd4Y0tqRi1hN0x4eWFWcDNicElFZzVqQ0ItTFBKX0ZWdmRq?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 02:40:50 GMT",
+      "source": "Yahoo股市",
+      "sentiment": "bear",
+      "sentimentLabel": "波動觀察",
+      "category": "active",
       "impact": "即時追蹤四強 ETF（0050、0056、00981A、00940）成分股權重與資金籌碼脈動"
     },
     {
       "id": "live-12",
-      "title": "00940開盤秒填息、全年配息創歷史新高！今年已3度調升配息金額下半年績效狠甩多數主動式ETF",
-      "link": "https://news.google.com/rss/articles/CBMimwRBVV95cUxQNnBOMzhJaGdyNnVTcm00b3lJTkZWRk0xSU14cnNqNDBUV1NqMUNqU0J3RUxudmVRYUtvcU9JYkg0b3hNaThvcVdKejdHdG5YOU9CZ0xxcTJHN3ljVVdld1p0b3BGLWF6NEJkdTRpVWtzcjZURDdVUGxnNWhpZWI3cm01MGNMM1R1SUs2RkFQSXpmeXhHdFZLSzhGV3RlV2s2X091Z0o2dWEtV2hfTi15cFVQWEtrQ3BKU2pBRUxfQlM4RVEtNUtlQU9IcklEbm1BVWRnbXRRYjBjQTFkZGpMODlwREJndU9MWmFvempRUXNHY015Y010elhGaXJmWk13Z09ONzQybXltNTMtVm42N0F0SVRWMXViSEdzTkJkb19LaElyc0hDNV81RnNVLUZOVFdKbXlza0otQnh4T2xUSWJTdEZlUHNSamU4MVQ5VFlFV1ZSNC16SGU3UWRqTTRwcEN3MUstNTY4T0NIdE9HTkhscmF4emRTUjI2YXNObUcySERkdkhQMUdLdkRVdnR4alBtNXpOdVF6X2dTb0p2a3VKdnFuTDRqY25MdXI3ZFoxUFJtM2kzU0NpcWRRWlUzM29QUDIzdnZ4bUk1UFBONWhxbF82Mm1wZjNwZzhFd0kwMjRmOTQxVFlFd0V1RkFpSGZXcENHa0ljQjk1MW5yOGlQQlQ0Sk1Cdl9RVHFsVm1SOGxwQzBnLWRvZw?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 08:05:00 GMT",
-      "source": "Yahoo股市",
+      "title": "一張0050配息多少錢？報酬率比領股息更重要",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBiWUp2ODB6ZDFxX3NiODZGVzZvZkx1cU5LWE1wQUgyZnI0YldjSlVicTYybHlNTFJwNk8zazVpanotUW9VdHVwWDNMT3o0X2l3WUpXaWdR?oc=5",
+      "pubDate": "Thu, 03 Dec 2026 08:00:00 GMT",
+      "source": "口袋證券",
       "sentiment": "bull",
       "sentimentLabel": "偏多焦點",
       "category": "dividend",
