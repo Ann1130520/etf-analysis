@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22 15:22:58",
+  "last_updated": "2026-12-22 17:17:52",
   "etfs": {
     "0050": {
       "symbol": "0050.TW",
@@ -250,10 +250,10 @@
   "macro": {
     "usd_twd": {
       "symbol": "TWD=X",
-      "price": 33.15,
+      "price": 33.12,
       "prev_close": 33.1,
-      "change": 0.05,
-      "change_percent": 0.15,
+      "change": 0.02,
+      "change_percent": 0.06,
       "high": 33.16,
       "low": 33.0,
       "volume": 0,
@@ -1952,6 +1952,17 @@
     },
     {
       "id": "live-2",
+      "title": "0056、00878、00919…100萬本金今年買誰最賺？它含息報酬逾4成、明年繼續？拆解高息ETF庫房有哪些貨",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVTl1dFZNRXpGaHp5Vi1lSnFIRTdaNm0zZXhrMUt1Tko1Sy0tcmkzejFuQ2l6a1NkbGlhSmVGRjJpX253QWdvaFp0SFg2emttZG5haXgzM0w5TG13MXhCNVhiSGxIcTZfQXJvSl93ZjBGRjJ1QWNqcXQyakF6OVVWTw?oc=5",
+      "pubDate": "Tue, 22 Dec 2026 08:34:38 GMT",
+      "source": "今周刊",
+      "sentiment": "neutral",
+      "sentimentLabel": "市場追蹤",
+      "category": "macro",
+      "impact": "即時追蹤四強 ETF（0050、0056、00981A、00940）成分股權重與資金籌碼脈動"
+    },
+    {
+      "id": "live-3",
       "title": "0056、00878都輸了！高股息ETF「配息回本率」排名出爐 這檔領息3年拿回近72萬",
       "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQOU1Hc1lrUGh1X2U1QjFpeDVXRjRJemJkX0N3WVctLTdGSVEzNkQ1LUFyVWJ6d1lRdFVhMzJGNWNYYzFrZlY3dExCUGlUeklvU3BsdFVHakVIbU5uYnhXRzBfd0xsUzdUUzJwajh6OHNfMFRGMVJZOWJhSVVWQ04xZWtnRkdoYjM1MW4tY0NBMGh0U3ByS1AzSUFFOWI1WDF3cXRJNDZUZ1hmcGVwWUY5WEhkSVd5MFZ4MTFNNHN6X2huWmdaekhsQXpPQnZpVE45RHNVVU1XUGFvWlNBd3Y3SkVNTFhobHFWcWxYSXduSDAzakJNN194dmFJaDVnS1p4S0F0RW4wRHJCZ1B5QS1CRkJuSlZGUzQ3MDF4WjJCaEc1MVFW?oc=5",
       "pubDate": "Sat, 19 Dec 2026 23:30:00 GMT",
@@ -1962,7 +1973,7 @@
       "impact": "即時追蹤四強 ETF（0050、0056、00981A、00940）成分股權重與資金籌碼脈動"
     },
     {
-      "id": "live-3",
+      "id": "live-4",
       "title": "2026 年 12 月除息 ETF 一覽｜00919、00939、00406A 配息金額、除息日、最後買進日總整理",
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9WTG14UlRJWTR0TGxVUC11WTNxNUNTVTBfUkhSYmNtLTl6NEtmaXVsMGxCZUNseThobHR0N2g4VjVFM0FNV0l2RHVvSFlQX1IwYkNlNFEtWXQySTJkUG1IVg?oc=5",
       "pubDate": "Tue, 22 Dec 2026 03:41:21 GMT",
@@ -1973,7 +1984,7 @@
       "impact": "即時追蹤四強 ETF（0050、0056、00981A、00940）成分股權重與資金籌碼脈動"
     },
     {
-      "id": "live-4",
+      "id": "live-5",
       "title": "00940開獎！連3月配0.06元 年息6.3％",
       "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE03QXpEcjg3bmREcnhhZ3g4ZDlSR3BIVWVIN09ZOXN5YndXbEVoTHJDX2h1Nk8yVk81UU51MHRFT21KOWd5Q0txUnp2QlJBc3JUZDE3ZlVDTG8?oc=5",
       "pubDate": "Tue, 22 Dec 2026 01:11:15 GMT",
@@ -1984,7 +1995,7 @@
       "impact": "即時追蹤四強 ETF（0050、0056、00981A、00940）成分股權重與資金籌碼脈動"
     },
     {
-      "id": "live-5",
+      "id": "live-6",
       "title": "一張0050配息多少錢？報酬率比領股息更重要",
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBiWUp2ODB6ZDFxX3NiODZGVzZvZkx1cU5LWE1wQUgyZnI0YldjSlVicTYybHlNTFJwNk8zazVpanotUW9VdHVwWDNMT3o0X2l3WUpXaWdR?oc=5",
       "pubDate": "Thu, 03 Dec 2026 08:00:00 GMT",
@@ -1995,29 +2006,7 @@
       "impact": "即時追蹤四強 ETF（0050、0056、00981A、00940）成分股權重與資金籌碼脈動"
     },
     {
-      "id": "live-6",
-      "title": "1表看》台股ETF一週湧入近20萬受益人！00919、00878、0056…它連3週稱霸正2同步吸人氣- 基金",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBuM1VxT1lFanZsZ05oS2xBZU5EN3hhOVlTVTF3QmEweTR5ZndLSDJYSXpFeUUtTWx1RUx0UEdFXzIyVHRtcmVxUGZWamZpWVRUOTVRMmk4R3pjYmpNUmhHMFprOHBib1l3Vmc?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 02:18:04 GMT",
-      "source": "旺得富理財網",
-      "sentiment": "neutral",
-      "sentimentLabel": "市場追蹤",
-      "category": "macro",
-      "impact": "即時追蹤四強 ETF（0050、0056、00981A、00940）成分股權重與資金籌碼脈動"
-    },
-    {
       "id": "live-7",
-      "title": "「正2教」大軍也搶進！20檔台股ETF受益人創高「0050、0056全上榜」 這檔連3周奪人氣王",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB2THZpVE1NTHFJbmh0eVIxMFN2QWhEVEVWS2J5RG8zaVhzRlQzRmY4Mkl1Y1pudVhDOWtfdFk1TWdLM1dFYTZwck1DWQ?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 01:40:00 GMT",
-      "source": "FTNN 新聞網",
-      "sentiment": "neutral",
-      "sentimentLabel": "市場追蹤",
-      "category": "macro",
-      "impact": "即時追蹤四強 ETF（0050、0056、00981A、00940）成分股權重與資金籌碼脈動"
-    },
-    {
-      "id": "live-8",
       "title": "00406A對00407A含息幾乎打平！揭掩護性買權配息術 破除不配息大贏迷思",
       "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1kZEt4TXYxTHY4dmdJWUFDTWhwQ1c5VEhUMDI4bmpJVUFJdVVqODVxNEVmSUFMOUFtUjdrYjQ0aTNvR25VMkt2bTBydmdnaE53NHZR0gFYQVVfeXFMUGNXYUxoZF9odkVjTC16MS1sQUNERUwxZThpTjFoQ2xlNWN4Mmxwenk5QXkxZXhxZ0t3WEI0WlRjdnRGSzkyWUtIcTNvby15NEhVc1dfbHRmNg?oc=5",
       "pubDate": "Tue, 22 Dec 2026 01:04:28 GMT",
@@ -2028,7 +2017,29 @@
       "impact": "即時追蹤四強 ETF（0050、0056、00981A、00940）成分股權重與資金籌碼脈動"
     },
     {
+      "id": "live-8",
+      "title": "「正2教」大軍也搶進！20檔台股ETF受益人創高「0050、0056全上榜」 這檔連3周奪人氣王",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB2THZpVE1NTHFJbmh0eVIxMFN2QWhEVEVWS2J5RG8zaVhzRlQzRmY4Mkl1Y1pudVhDOWtfdFk1TWdLM1dFYTZwck1DWQ?oc=5",
+      "pubDate": "Tue, 22 Dec 2026 01:40:00 GMT",
+      "source": "FTNN 新聞網",
+      "sentiment": "neutral",
+      "sentimentLabel": "市場追蹤",
+      "category": "macro",
+      "impact": "即時追蹤四強 ETF（0050、0056、00981A、00940）成分股權重與資金籌碼脈動"
+    },
+    {
       "id": "live-9",
+      "title": "1表看》台股ETF一週湧入近20萬受益人！00919、00878、0056…它連3週稱霸正2同步吸人氣- 基金",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBuM1VxT1lFanZsZ05oS2xBZU5EN3hhOVlTVTF3QmEweTR5ZndLSDJYSXpFeUUtTWx1RUx0UEdFXzIyVHRtcmVxUGZWamZpWVRUOTVRMmk4R3pjYmpNUmhHMFprOHBib1l3Vmc?oc=5",
+      "pubDate": "Tue, 22 Dec 2026 02:19:06 GMT",
+      "source": "旺得富理財網",
+      "sentiment": "neutral",
+      "sentimentLabel": "市場追蹤",
+      "category": "macro",
+      "impact": "即時追蹤四強 ETF（0050、0056、00981A、00940）成分股權重與資金籌碼脈動"
+    },
+    {
+      "id": "live-10",
       "title": "11家投信、30檔ETF大比拚！0050受益人稱霸 6檔突破百萬人",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1sOG05U3VKdVNBV1d5Mm5GTEszM2JLRVlCZk5ueDNxcFVWQnFqX2kxeU9yMENhb2RsMDhCb0NDOWZEcng2b180VG5iTnZ2bjVlM3Z1MllTYjUtRlU?oc=5",
       "pubDate": "Tue, 22 Dec 2026 03:40:46 GMT",
@@ -2039,22 +2050,11 @@
       "impact": "即時追蹤四強 ETF（0050、0056、00981A、00940）成分股權重與資金籌碼脈動"
     },
     {
-      "id": "live-10",
+      "id": "live-11",
       "title": "1/7 除息 00940(元大台灣價值高息) 配息快報｜每單位配發 0.06 元-ETF股長",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdGxXankxcnR5enp2Rk5MN2RRamNRQUhrZU1ZcUJacWN6QjBvdzBWYk43YVlMZGNZTG5hTnZjYXg5QUZrRGE2WU1jeFAyczA2UmxGRUlMY2hlTV80U1pXbW1sRS0xSkpYOGVLVnFPYU81UFhrRUxsZy1qOGstX0dQTA?oc=5",
       "pubDate": "Mon, 21 Dec 2026 10:01:00 GMT",
       "source": "CMoney投資網誌",
-      "sentiment": "bull",
-      "sentimentLabel": "偏多焦點",
-      "category": "dividend",
-      "impact": "即時追蹤四強 ETF（0050、0056、00981A、00940）成分股權重與資金籌碼脈動"
-    },
-    {
-      "id": "live-11",
-      "title": "00981A配息0.47→0.16元！有人連「結婚基金」都被套牢…艾蜜莉為何「1張都不買」：想穩領息，就別追爆發力",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE41V2VERzV2LTRESU1JQ2czOGN0TWh4MWNMRnpEdnNkNWlIdTFXWDVqdU5LaU5TZU9mdE9mc3I3ckd6ZTRvbWg3V0s0TThXTUpGNFRySlB3?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 02:00:16 GMT",
-      "source": "LINE TODAY",
       "sentiment": "bull",
       "sentimentLabel": "偏多焦點",
       "category": "dividend",
