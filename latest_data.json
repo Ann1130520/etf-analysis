@@ -1,24 +1,24 @@
 {
-  "last_updated": "2026-12-30 15:42:58",
+  "last_updated": "2026-12-30 17:39:35",
   "etfs": {
     "0050": {
       "symbol": "0050.TW",
       "price": 91.5,
-      "prev_close": 88.85,
-      "change": 2.65,
-      "change_percent": 2.98,
+      "prev_close": 90.8,
+      "change": 0.7,
+      "change_percent": 0.77,
       "high": 91.7,
       "low": 89.8,
       "volume": 77535515,
       "status": "success",
       "technicals": {
-        "ma5": 89.42,
-        "ma20": 91.01,
-        "ma60": 98.86,
-        "ma240": 94.22,
-        "bias_20": 0.54,
-        "bias_60": -7.44,
-        "rsi14": 49.3,
+        "ma5": 89.49,
+        "ma20": 90.66,
+        "ma60": 98.49,
+        "ma240": 94.32,
+        "bias_20": 0.93,
+        "bias_60": -7.1,
+        "rsi14": 49.4,
         "trend": "短期轉強 (站上20MA月線)"
       },
       "dividend_1y": {
@@ -40,22 +40,22 @@
     "0056": {
       "symbol": "0056.TW",
       "price": 45.76,
-      "prev_close": 44.66,
-      "change": 1.1,
-      "change_percent": 2.46,
+      "prev_close": 45.62,
+      "change": 0.14,
+      "change_percent": 0.31,
       "high": 45.79,
       "low": 45.13,
       "volume": 15716645,
       "status": "success",
       "technicals": {
-        "ma5": 44.95,
-        "ma20": 45.91,
-        "ma60": 51.11,
-        "ma240": 47.4,
-        "bias_20": -0.33,
-        "bias_60": -10.47,
-        "rsi14": 46.2,
-        "trend": "均線下方弱勢整理"
+        "ma5": 45.02,
+        "ma20": 45.75,
+        "ma60": 50.92,
+        "ma240": 47.44,
+        "bias_20": 0.02,
+        "bias_60": -10.13,
+        "rsi14": 46.3,
+        "trend": "短期轉強 (站上20MA月線)"
       },
       "dividend_1y": {
         "total_amount": 4.936,
@@ -84,20 +84,20 @@
     "00981A": {
       "symbol": "00981A.TW",
       "price": 20.33,
-      "prev_close": 19.37,
-      "change": 0.96,
-      "change_percent": 4.96,
+      "prev_close": 20.41,
+      "change": -0.08,
+      "change_percent": -0.39,
       "high": 20.33,
       "low": 19.75,
       "volume": 99211771,
       "status": "success",
       "technicals": {
-        "ma5": 19.58,
-        "ma20": 20.96,
-        "ma60": 24.4,
-        "ma240": 25.38,
-        "bias_20": -3.01,
-        "bias_60": -16.68,
+        "ma5": 19.65,
+        "ma20": 20.8,
+        "ma60": 24.22,
+        "ma240": 25.4,
+        "bias_20": -2.26,
+        "bias_60": -16.06,
         "rsi14": 46.1,
         "trend": "均線下方弱勢整理"
       },
@@ -128,20 +128,20 @@
     "00940": {
       "symbol": "00940.TW",
       "price": 11.55,
-      "prev_close": 11.35,
-      "change": 0.2,
-      "change_percent": 1.76,
+      "prev_close": 11.53,
+      "change": 0.02,
+      "change_percent": 0.17,
       "high": 11.56,
       "low": 11.45,
       "volume": 3550667,
       "status": "success",
       "technicals": {
-        "ma5": 11.41,
-        "ma20": 11.25,
-        "ma60": 12.1,
-        "ma240": 11.45,
-        "bias_20": 2.67,
-        "bias_60": -4.55,
+        "ma5": 11.43,
+        "ma20": 11.24,
+        "ma60": 12.08,
+        "ma240": 11.46,
+        "bias_20": 2.76,
+        "bias_60": -4.39,
         "rsi14": 52.9,
         "trend": "短期轉強 (站上20MA月線)"
       },
@@ -250,10 +250,10 @@
   "macro": {
     "usd_twd": {
       "symbol": "TWD=X",
-      "price": 33.06,
+      "price": 33.08,
       "prev_close": 33.06,
-      "change": 0.0,
-      "change_percent": 0.0,
+      "change": 0.02,
+      "change_percent": 0.06,
       "high": 33.12,
       "low": 32.99,
       "volume": 0,
@@ -272,40 +272,40 @@
     }
   },
   "institutional": {
-    "0050": {
-      "date": "20261229",
-      "foreign_lots": -20.9,
-      "trust_lots": 2200.0,
-      "dealer_lots": 34847.6,
-      "total_lots": 37026.6
-    },
-    "00981A": {
-      "date": "20261229",
-      "foreign_lots": 3833.0,
-      "trust_lots": 0.0,
-      "dealer_lots": 23300.8,
-      "total_lots": 27133.8
+    "2330": {
+      "date": "20261230",
+      "foreign_lots": 127.1,
+      "trust_lots": 275.6,
+      "dealer_lots": 1219.5,
+      "total_lots": 1622.2
     },
     "00940": {
-      "date": "20261229",
-      "foreign_lots": -190.0,
+      "date": "20261230",
+      "foreign_lots": 29.0,
       "trust_lots": 0.0,
-      "dealer_lots": 3242.2,
-      "total_lots": 3052.2
+      "dealer_lots": 1502.8,
+      "total_lots": 1531.8
+    },
+    "0050": {
+      "date": "20261230",
+      "foreign_lots": -21041.0,
+      "trust_lots": 7730.0,
+      "dealer_lots": 12320.6,
+      "total_lots": -990.4
+    },
+    "00981A": {
+      "date": "20261230",
+      "foreign_lots": -8776.4,
+      "trust_lots": 0.0,
+      "dealer_lots": 1721.3,
+      "total_lots": -7055.2
     },
     "0056": {
-      "date": "20261229",
-      "foreign_lots": 2332.6,
-      "trust_lots": 220.0,
-      "dealer_lots": -168.6,
-      "total_lots": 2383.9
-    },
-    "2330": {
-      "date": "20261229",
-      "foreign_lots": -654.5,
-      "trust_lots": 689.9,
-      "dealer_lots": 953.0,
-      "total_lots": 988.3
+      "date": "20261230",
+      "foreign_lots": -2171.7,
+      "trust_lots": 238.0,
+      "dealer_lots": -5364.6,
+      "total_lots": -7298.3
     }
   },
   "history": {
@@ -2007,10 +2007,10 @@
     },
     {
       "id": "live-7",
-      "title": "00981A配息狠砍剩0.16元！超馬芭樂：高波動ETF別死抱，靠這兩招穩穩駕馭",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE14XzJzNTEySFJjS1RYMXg4WWpfZWQxOXBOSDBiNGZoSWZSMkVmM1RUUE8wUlE2TDQ3ZGlyYWV3SjlmeUxOR3B2d1NFcE9BbWdJSVM5cE5ZbEEyX2M?oc=5",
-      "pubDate": "Wed, 30 Dec 2026 03:51:00 GMT",
-      "source": "鏡週刊Mirror Media",
+      "title": "0056配息1.72元？除息日發息日！股價45元能買？便宜昂貴價一表看…年化配息率11%月領1萬本多少",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWm43ZHhpOEdrYldEZ081WVF3dE1wNnhvQmo5SXFOX290b1kzQ090Szlndl9uZU14Y0RhbTlFTEpKYnVnR2gxSzFfTm9rQXFTOUtjOFhJbUNuaFZmQ2pBSHlTY1NuUEFiZ1NydEI4U1NPNFFQblVjMUpWSnlOc2NQeg?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 07:40:27 GMT",
+      "source": "今周刊",
       "sentiment": "bull",
       "sentimentLabel": "偏多焦點",
       "category": "dividend",
@@ -2018,10 +2018,10 @@
     },
     {
       "id": "live-8",
-      "title": "0056配息1.72元？除息日發息日！股價45元能買？便宜昂貴價一表看…年化配息率11%月領1萬本多少",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWm43ZHhpOEdrYldEZ081WVF3dE1wNnhvQmo5SXFOX290b1kzQ090Szlndl9uZU14Y0RhbTlFTEpKYnVnR2gxSzFfTm9rQXFTOUtjOFhJbUNuaFZmQ2pBSHlTY1NuUEFiZ1NydEI4U1NPNFFQblVjMUpWSnlOc2NQeg?oc=5",
-      "pubDate": "Wed, 30 Dec 2026 04:37:59 GMT",
-      "source": "今周刊",
+      "title": "00981A配息狠砍剩0.16元！超馬芭樂：高波動ETF別死抱，靠這兩招穩穩駕馭",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE14XzJzNTEySFJjS1RYMXg4WWpfZWQxOXBOSDBiNGZoSWZSMkVmM1RUUE8wUlE2TDQ3ZGlyYWV3SjlmeUxOR3B2d1NFcE9BbWdJSVM5cE5ZbEEyX2M?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 03:51:00 GMT",
+      "source": "鏡週刊Mirror Media",
       "sentiment": "bull",
       "sentimentLabel": "偏多焦點",
       "category": "dividend",
