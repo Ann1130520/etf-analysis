@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01 22:38:01",
+  "last_updated": "2027-01-02 03:36:19",
   "etfs": {
     "0050": {
       "symbol": "0050.TW",
@@ -1963,17 +1963,6 @@
     },
     {
       "id": "live-3",
-      "title": "0056配息沒縮水！2027第一季照配1.72元，月領1萬要買幾張？",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8wUUpyRk15TWJ2WDl0c1ROelFXZjlCUzNvQkk1Z2UzSWNpbllXbFpLLU5VTlloMHZmQ1pWY1BLWUdXVVJpa29pbi1OejlzNEVsdnd4VG1sd05fa3BjSURzLXFyblNMcUlfYmxHMw?oc=5",
-      "pubDate": "Fri, 01 Jan 2027 03:37:26 GMT",
-      "source": "數位時代",
-      "sentiment": "bear",
-      "sentimentLabel": "波動觀察",
-      "category": "dividend",
-      "impact": "即時追蹤四強 ETF（0050、0056、00981A、00940）成分股權重與資金籌碼脈動"
-    },
-    {
-      "id": "live-4",
       "title": "2027存股攻略！0056、00878、00919…高股息ETF全年配息總盤點 投入100萬「這檔」月領逾1.5萬元",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Oa0hpWmVueTN6b1pEMUZzb0VQMVhTa1RUNHdLdWk5SC1IbTVpYk13YVlIWmVFZGh3cDN6U2hNN2g3V3pDZC1nNEtOeXdJN2RLRThheXhITUQ5RDlrZl93?oc=5",
       "pubDate": "Thu, 31 Dec 2026 06:03:00 GMT",
@@ -1984,13 +1973,24 @@
       "impact": "即時追蹤四強 ETF（0050、0056、00981A、00940）成分股權重與資金籌碼脈動"
     },
     {
-      "id": "live-5",
+      "id": "live-4",
       "title": "2027 年 1 月除息 ETF 一覽｜00940、00946 最後買進日，0056、0050、00929 何時除息？",
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5kc2JiaUxtWW44UUVrc1BvTlhkUkdtOVZGTFdYSF9JeVI2NWVIQ2ZIN1llTU9kVGFOeVRXeW1RRlBTb3AzaDJ6SmpZcEdVZ2RDcU9oZEhUeTAxQUlzeUc3Sg?oc=5",
       "pubDate": "Thu, 31 Dec 2026 02:34:00 GMT",
       "source": "經理人",
       "sentiment": "neutral",
       "sentimentLabel": "市場追蹤",
+      "category": "dividend",
+      "impact": "即時追蹤四強 ETF（0050、0056、00981A、00940）成分股權重與資金籌碼脈動"
+    },
+    {
+      "id": "live-5",
+      "title": "0056配息沒縮水！2027第一季照配1.72元，月領1萬要買幾張？",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8wUUpyRk15TWJ2WDl0c1ROelFXZjlCUzNvQkk1Z2UzSWNpbllXbFpLLU5VTlloMHZmQ1pWY1BLWUdXVVJpa29pbi1OejlzNEVsdnd4VG1sd05fa3BjSURzLXFyblNMcUlfYmxHMw?oc=5",
+      "pubDate": "Fri, 01 Jan 2027 03:37:26 GMT",
+      "source": "數位時代",
+      "sentiment": "bear",
+      "sentimentLabel": "波動觀察",
       "category": "dividend",
       "impact": "即時追蹤四強 ETF（0050、0056、00981A、00940）成分股權重與資金籌碼脈動"
     },
@@ -2018,17 +2018,6 @@
     },
     {
       "id": "live-8",
-      "title": "小編下班聊點錢》0056、0050、00403A…2027年ETF誰先上場？內行揭「4階段」輪動劇本：00981A恐等到第2季 - 基金",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9hLVBGdlJ4VVM2ZEFVNzcyNjJHVWY3N09QUW5ucXBOeUw2M0J2d2YteDJLLTVLbGRxM3BRME9ZS25yYUVHUVlEYnN0RGlUWWZiOF9PN0s4ZDZfLVhmVFk1aHNpREhwWjVuWmc?oc=5",
-      "pubDate": "Fri, 01 Jan 2027 08:02:12 GMT",
-      "source": "旺得富理財網",
-      "sentiment": "neutral",
-      "sentimentLabel": "市場追蹤",
-      "category": "active",
-      "impact": "即時追蹤四強 ETF（0050、0056、00981A、00940）成分股權重與資金籌碼脈動"
-    },
-    {
-      "id": "live-9",
       "title": "快訊／186萬股民注意！0056續配1.72元　明年1／22除息",
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBpRTdzMVhyOWZ2am9IMFd1YjdORzg2S2lUSkhzVTdtQ2REcmU1NEpKal90bjNYeFYtUjFqelV2N0RFSDJVU3g5SjR0SjVUMjRJdVHSAVBBVV95cUxQR1EyWFotVEVnMkNlWmdpSFVQMFNKeGZsNXBTQU9KeDgyMjZ6NTFJVkVZYTRrVnZubGdkaUNlSjVES1lJV2dSWGxENlZxUEVUSw?oc=5",
       "pubDate": "Thu, 31 Dec 2026 08:15:00 GMT",
@@ -2039,7 +2028,7 @@
       "impact": "即時追蹤四強 ETF（0050、0056、00981A、00940）成分股權重與資金籌碼脈動"
     },
     {
-      "id": "live-10",
+      "id": "live-9",
       "title": "0056配息出爐 擬再配1.72元、單季配息率逾3%",
       "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5tNTJRaDA3RU1lTzlUb1RtcVhFbGxHSDNha2xyTnhlV2tXTlk2QVRBRkJsVTNEQjBZU2pNS3R3ZWg0MnVOZlVaRWplT05HNU1wYWJB0gFYQVVfeXFMTXB6UnpfaUFyOUx3TEhTbVRBMmVHR0ZJMlh2Yy1ILW1aZlRzYW1xcFNzLURMMFlFQzZKZkRRcGR0YWhOOGNFNl95eDkzU3JJdDJWS0NKZHh0Uw?oc=5",
       "pubDate": "Thu, 31 Dec 2026 08:24:38 GMT",
@@ -2050,22 +2039,33 @@
       "impact": "即時追蹤四強 ETF（0050、0056、00981A、00940）成分股權重與資金籌碼脈動"
     },
     {
-      "id": "live-11",
-      "title": "00406A破發再破發！月配0.138元、年化配息率仍逾26％ 達人揭配息關鍵：乾脆買這檔",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9Ha09pOTh3MXdLckhwVmJ6MWY5dGFteEtLZDg4NXhNSktjbEl4ZGNDYWRQUjUxNGk1d1FjdE9MNldJMWlObFBkbWM1bw?oc=5",
-      "pubDate": "Fri, 01 Jan 2027 10:10:00 GMT",
-      "source": "FTNN 新聞網",
+      "id": "live-10",
+      "title": "192萬投資人看過來! 0056季配息沒縮水、維持每單位1.72元",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5QR3FzTWxvOERnQ0NkX3YwZ0U5VGtJM0RIVm9Qb0dENjJ0M2M4ZldMOFhPTW4wR082ZjluaWRfQlNGMzFzQ2tzcmtEeU1vektubEwyMllOS2paMjdVTFI40gFkQVVfeXFMUGNyQnU2Mm4yQ3EyaWd6dWFDWlJPeDJTWVdwZ2JOaHJTc2RwZ3ZXS2VCMWxCYkFYb2VBMjNVc2p4WDV2V28tem5qOGtUckdBdWZCMktfaE9FRDhJU3N6anRnbW9Baw?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 08:23:01 GMT",
+      "source": "自由財經",
       "sentiment": "bear",
       "sentimentLabel": "波動觀察",
       "category": "dividend",
       "impact": "即時追蹤四強 ETF（0050、0056、00981A、00940）成分股權重與資金籌碼脈動"
     },
     {
-      "id": "live-12",
+      "id": "live-11",
       "title": "0056配息1.72元，除息日發息日！股價45元能買？便宜昂貴價一表看…年化配息率15%月領1萬本多少",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWm43ZHhpOEdrYldEZ081WVF3dE1wNnhvQmo5SXFOX290b1kzQ090Szlndl9uZU14Y0RhbTlFTEpKYnVnR2gxSzFfTm9rQXFTOUtjOFhJbUNuaFZmQ2pBSHlTY1NuUEFiZ1NydEI4U1NPNFFQblVjMUpWSnlOc2NQeg?oc=5",
       "pubDate": "Fri, 01 Jan 2027 05:48:27 GMT",
       "source": "今周刊",
+      "sentiment": "bull",
+      "sentimentLabel": "偏多焦點",
+      "category": "dividend",
+      "impact": "即時追蹤四強 ETF（0050、0056、00981A、00940）成分股權重與資金籌碼脈動"
+    },
+    {
+      "id": "live-12",
+      "title": "0056配息出爐 擬發1.72元！含息報酬46.54%超車同業",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9uWUpqYWM4a1ZLbGN3WDNLcVJ6R2kzR0RyM1hpSmNrWXdDSVVaS3Y3b2RHa0VqQzI2bjA1WFFBN0c4Q1Q4QjFxbjZoTQ?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 09:05:40 GMT",
+      "source": "三立新聞",
       "sentiment": "bull",
       "sentimentLabel": "偏多焦點",
       "category": "dividend",
